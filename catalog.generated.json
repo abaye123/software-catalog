@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T15:50:38.496Z",
+  "generatedAt": "2026-11-28T23:07:40.928Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 12,
-      "downloads": 1027,
+      "downloads": 1028,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 221
+            "downloads": 222
           }
         ]
       }
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 309,
+      "downloads": 310,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",

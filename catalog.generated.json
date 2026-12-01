@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:48:59.614Z",
+  "generatedAt": "2026-12-01T08:09:04.904Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 879,
+      "downloads": 881,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1187,7 +1187,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/TapLingo/",
       "stars": 2,
-      "downloads": 88,
+      "downloads": 92,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1198,7 +1198,7 @@
             "name": "TapLingo-Setup-1.0.0.exe",
             "url": "https://github.com/abaye123/TapLingo/releases/download/v1.0.0/TapLingo-Setup-1.0.0.exe",
             "size": 8222024,
-            "downloads": 88
+            "downloads": 92
           }
         ]
       }
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 170,
+      "downloads": 185,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1492,19 +1492,19 @@
             "name": "FAT32Formatter_v1.0.0.exe",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0.exe",
             "size": 22423528,
-            "downloads": 132
+            "downloads": 138
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.rar",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0_password_123.rar",
             "size": 22249662,
-            "downloads": 16
+            "downloads": 20
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.zip",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0_password_123.zip",
             "size": 22366781,
-            "downloads": 22
+            "downloads": 27
           }
         ]
       }

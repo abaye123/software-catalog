@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:09:32.517Z",
+  "generatedAt": "2026-12-04T09:23:34.594Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 12,
-      "downloads": 1035,
+      "downloads": 1037,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 229
+            "downloads": 231
           }
         ]
       }
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 888,
+      "downloads": 912,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1009,19 +1009,19 @@
             "name": "latest-linux.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest-linux.yml",
             "size": 527,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "name": "latest-mac.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest-mac.yml",
             "size": 885,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 154
+            "downloads": 159
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1039,7 +1039,7 @@
             "name": "musicradio-1.0.13-mac-arm64.dmg",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-mac-arm64.dmg",
             "size": 49576816,
-            "downloads": 0
+            "downloads": 2
           },
           {
             "name": "musicradio-1.0.13-mac-arm64.zip",
@@ -1057,7 +1057,7 @@
             "name": "musicradio-1.0.13-mac-x64.dmg",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-mac-x64.dmg",
             "size": 58718551,
-            "downloads": 0
+            "downloads": 3
           },
           {
             "name": "musicradio-1.0.13-mac-x64.zip",
@@ -1087,7 +1087,7 @@
             "name": "MusicRadio-1.0.13.apk",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/MusicRadio-1.0.13.apk",
             "size": 6480463,
-            "downloads": 27
+            "downloads": 28
           }
         ]
       }
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 316,
+      "downloads": 318,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",
@@ -1451,7 +1451,7 @@
             "name": "ZerachExplorer_portable.exe",
             "url": "https://github.com/abaye123/ZerachExplorer/releases/download/v2.0.0/ZerachExplorer_portable.exe",
             "size": 65328648,
-            "downloads": 7
+            "downloads": 8
           },
           {
             "name": "ZerachExplorer_setup.exe",

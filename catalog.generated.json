@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:16:31.023Z",
+  "generatedAt": "2026-12-05T14:55:02.001Z",
   "software": [
     {
       "id": "cosmos",
@@ -1360,7 +1360,7 @@
       ],
       "pricing": "free",
       "stars": 1,
-      "downloads": 11,
+      "downloads": 13,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1371,13 +1371,13 @@
             "name": "Laser_Counter_1.0.0.exe",
             "url": "https://github.com/abaye123/LaserCounter/releases/download/v1.0.0/Laser_Counter_1.0.0.exe",
             "size": 22368232,
-            "downloads": 10
+            "downloads": 11
           },
           {
             "name": "Laser_Counter_Setup_1.0.0.exe",
             "url": "https://github.com/abaye123/LaserCounter/releases/download/v1.0.0/Laser_Counter_Setup_1.0.0.exe",
             "size": 24620112,
-            "downloads": 1
+            "downloads": 2
           }
         ]
       }
@@ -1564,7 +1564,7 @@
       ],
       "pricing": "free",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 15,
       "hasRelease": true,
       "release": {
         "tag": "v1.2.0",
@@ -1575,7 +1575,7 @@
             "name": "audio_analyzer_v1.2.0.exe",
             "url": "https://github.com/abaye123/AudioAnalyzer/releases/download/v1.2.0/audio_analyzer_v1.2.0.exe",
             "size": 170800168,
-            "downloads": 12
+            "downloads": 13
           }
         ]
       }

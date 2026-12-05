@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:05:30.266Z",
+  "generatedAt": "2026-12-05T05:16:31.023Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 13,
-      "downloads": 1040,
+      "downloads": 1050,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 233
+            "downloads": 234
           }
         ]
       }
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 915,
+      "downloads": 926,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1152,7 +1152,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/Kolsites/",
       "stars": 5,
-      "downloads": 43,
+      "downloads": 51,
       "hasRelease": true,
       "release": {
         "tag": "v1.7.1",
@@ -1163,7 +1163,7 @@
             "name": "Kolsites-Setup-1.7.1.exe",
             "url": "https://github.com/abaye123/Kolsites/releases/download/v1.7.1/Kolsites-Setup-1.7.1.exe",
             "size": 9728213,
-            "downloads": 19
+            "downloads": 20
           }
         ]
       }
@@ -1187,7 +1187,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/TapLingo/",
       "stars": 2,
-      "downloads": 92,
+      "downloads": 93,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1198,7 +1198,7 @@
             "name": "TapLingo-Setup-1.0.0.exe",
             "url": "https://github.com/abaye123/TapLingo/releases/download/v1.0.0/TapLingo-Setup-1.0.0.exe",
             "size": 8222024,
-            "downloads": 92
+            "downloads": 93
           }
         ]
       }
@@ -1314,7 +1314,7 @@
       ],
       "pricing": "free",
       "stars": 3,
-      "downloads": 20,
+      "downloads": 24,
       "hasRelease": true,
       "release": {
         "tag": "v0.6.0",
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 185,
+      "downloads": 186,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1492,7 +1492,7 @@
             "name": "FAT32Formatter_v1.0.0.exe",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0.exe",
             "size": 22423528,
-            "downloads": 138
+            "downloads": 139
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.rar",
@@ -1529,7 +1529,7 @@
       ],
       "pricing": "free",
       "stars": 4,
-      "downloads": 54,
+      "downloads": 56,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.1",
@@ -1540,7 +1540,7 @@
             "name": "TalmudFormulas-Setup-1.0.1.exe",
             "url": "https://github.com/abaye123/TalmudFormulas/releases/download/v1.0.1/TalmudFormulas-Setup-1.0.1.exe",
             "size": 180856984,
-            "downloads": 7
+            "downloads": 8
           }
         ]
       }

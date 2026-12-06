@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:54:34.269Z",
+  "generatedAt": "2026-12-06T14:53:50.274Z",
   "software": [
     {
       "id": "cosmos",
@@ -1279,7 +1279,7 @@
       ],
       "pricing": "free",
       "stars": 2,
-      "downloads": 103,
+      "downloads": 105,
       "hasRelease": true,
       "release": {
         "tag": "v2.1.0",
@@ -1290,7 +1290,7 @@
             "name": "Voltrix_setop_2.1.0_signed.exe",
             "url": "https://github.com/abaye123/Voltrix/releases/download/v2.1.0/Voltrix_setop_2.1.0_signed.exe",
             "size": 70424864,
-            "downloads": 64
+            "downloads": 65
           }
         ]
       }

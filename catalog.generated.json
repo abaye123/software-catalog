@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:37:38.360Z",
+  "generatedAt": "2026-12-06T04:54:34.269Z",
   "software": [
     {
       "id": "cosmos",
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 318,
+      "downloads": 322,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",

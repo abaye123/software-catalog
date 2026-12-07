@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:53:50.274Z",
+  "generatedAt": "2026-12-07T17:54:46.826Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 930,
+      "downloads": 942,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1009,31 +1009,31 @@
             "name": "latest-linux.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest-linux.yml",
             "size": 527,
-            "downloads": 2
+            "downloads": 4
           },
           {
             "name": "latest-mac.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest-mac.yml",
             "size": 885,
-            "downloads": 2
+            "downloads": 4
           },
           {
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 166
+            "downloads": 170
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-linux-amd64.deb",
             "size": 48407092,
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "musicradio-1.0.13-linux-arm64.deb",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-linux-arm64.deb",
             "size": 45437652,
-            "downloads": 0
+            "downloads": 1
           },
           {
             "name": "musicradio-1.0.13-mac-arm64.dmg",

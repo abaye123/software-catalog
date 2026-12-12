@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:44:19.727Z",
+  "generatedAt": "2026-12-12T04:48:42.782Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 958,
+      "downloads": 960,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 180
+            "downloads": 182
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",

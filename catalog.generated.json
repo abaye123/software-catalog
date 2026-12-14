@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T02:56:41.601Z",
+  "generatedAt": "2026-12-14T23:55:37.060Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 13,
-      "downloads": 1059,
+      "downloads": 1060,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 242
+            "downloads": 243
           }
         ]
       }
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 963,
+      "downloads": 968,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 183
+            "downloads": 187
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1075,7 +1075,7 @@
             "name": "musicradio-1.0.13-win-x64-nsis.exe",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-win-x64-nsis.exe",
             "size": 49584367,
-            "downloads": 52
+            "downloads": 53
           },
           {
             "name": "musicradio-1.0.13-win-x64-nsis.exe.blockmap",
@@ -1221,7 +1221,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 2,
+      "downloads": 3,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1232,7 +1232,7 @@
             "name": "Lumio-Setup-1.0.0-x64.exe",
             "url": "https://github.com/abaye123/Lumio/releases/download/v1.0.0/Lumio-Setup-1.0.0-x64.exe",
             "size": 8947536,
-            "downloads": 2
+            "downloads": 3
           }
         ]
       }
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 325,
+      "downloads": 328,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",
@@ -1451,7 +1451,7 @@
             "name": "ZerachExplorer_portable.exe",
             "url": "https://github.com/abaye123/ZerachExplorer/releases/download/v2.0.0/ZerachExplorer_portable.exe",
             "size": 65328648,
-            "downloads": 8
+            "downloads": 10
           },
           {
             "name": "ZerachExplorer_setup.exe",
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 194,
+      "downloads": 195,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1492,7 +1492,7 @@
             "name": "FAT32Formatter_v1.0.0.exe",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0.exe",
             "size": 22423528,
-            "downloads": 142
+            "downloads": 143
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.rar",

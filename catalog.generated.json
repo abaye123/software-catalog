@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:17:12.252Z",
+  "generatedAt": "2026-12-14T02:56:41.601Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 13,
-      "downloads": 1058,
+      "downloads": 1059,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 241
+            "downloads": 242
           }
         ]
       }
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 961,
+      "downloads": 963,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1057,7 +1057,7 @@
             "name": "musicradio-1.0.13-mac-x64.dmg",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-mac-x64.dmg",
             "size": 58718551,
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "musicradio-1.0.13-mac-x64.zip",
@@ -1075,7 +1075,7 @@
             "name": "musicradio-1.0.13-win-x64-nsis.exe",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/musicradio-1.0.13-win-x64-nsis.exe",
             "size": 49584367,
-            "downloads": 51
+            "downloads": 52
           },
           {
             "name": "musicradio-1.0.13-win-x64-nsis.exe.blockmap",
@@ -1314,7 +1314,7 @@
       ],
       "pricing": "free",
       "stars": 3,
-      "downloads": 28,
+      "downloads": 29,
       "hasRelease": true,
       "release": {
         "tag": "v0.6.0",
@@ -1325,7 +1325,7 @@
             "name": "shchametai_0.6.0_x64-portable.exe",
             "url": "https://github.com/abaye123/shchametai/releases/download/v0.6.0/shchametai_0.6.0_x64-portable.exe",
             "size": 9763840,
-            "downloads": 2
+            "downloads": 3
           },
           {
             "name": "shchametai_0.6.0_x64-setup.exe",
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 193,
+      "downloads": 194,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1504,7 +1504,7 @@
             "name": "FAT32Formatter_v1.0.0_password_123.zip",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0_password_123.zip",
             "size": 22366781,
-            "downloads": 29
+            "downloads": 30
           }
         ]
       }

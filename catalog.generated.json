@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:16:19.005Z",
+  "generatedAt": "2026-12-16T20:36:30.434Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 970,
+      "downloads": 972,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 188
+            "downloads": 190
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1152,7 +1152,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/Kolsites/",
       "stars": 5,
-      "downloads": 51,
+      "downloads": 52,
       "hasRelease": true,
       "release": {
         "tag": "v1.7.1",
@@ -1163,7 +1163,7 @@
             "name": "Kolsites-Setup-1.7.1.exe",
             "url": "https://github.com/abaye123/Kolsites/releases/download/v1.7.1/Kolsites-Setup-1.7.1.exe",
             "size": 9728213,
-            "downloads": 20
+            "downloads": 21
           }
         ]
       }
@@ -1187,7 +1187,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/TapLingo/",
       "stars": 2,
-      "downloads": 93,
+      "downloads": 94,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1198,7 +1198,7 @@
             "name": "TapLingo-Setup-1.0.0.exe",
             "url": "https://github.com/abaye123/TapLingo/releases/download/v1.0.0/TapLingo-Setup-1.0.0.exe",
             "size": 8222024,
-            "downloads": 93
+            "downloads": 94
           }
         ]
       }
@@ -1279,7 +1279,7 @@
       ],
       "pricing": "free",
       "stars": 2,
-      "downloads": 105,
+      "downloads": 106,
       "hasRelease": true,
       "release": {
         "tag": "v2.1.0",
@@ -1290,7 +1290,7 @@
             "name": "Voltrix_setop_2.1.0_signed.exe",
             "url": "https://github.com/abaye123/Voltrix/releases/download/v2.1.0/Voltrix_setop_2.1.0_signed.exe",
             "size": 70424864,
-            "downloads": 65
+            "downloads": 66
           }
         ]
       }
@@ -1314,7 +1314,7 @@
       ],
       "pricing": "free",
       "stars": 3,
-      "downloads": 29,
+      "downloads": 30,
       "hasRelease": true,
       "release": {
         "tag": "v0.6.0",
@@ -1331,7 +1331,7 @@
             "name": "shchametai_0.6.0_x64-setup.exe",
             "url": "https://github.com/abaye123/shchametai/releases/download/v0.6.0/shchametai_0.6.0_x64-setup.exe",
             "size": 3991305,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "name": "shchametai_0.6.0_x64_en-US.msi",
@@ -1360,7 +1360,7 @@
       ],
       "pricing": "free",
       "stars": 1,
-      "downloads": 13,
+      "downloads": 14,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1377,7 +1377,7 @@
             "name": "Laser_Counter_Setup_1.0.0.exe",
             "url": "https://github.com/abaye123/LaserCounter/releases/download/v1.0.0/Laser_Counter_Setup_1.0.0.exe",
             "size": 24620112,
-            "downloads": 2
+            "downloads": 3
           }
         ]
       }
@@ -1400,7 +1400,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 4,
+      "downloads": 5,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1411,7 +1411,7 @@
             "name": "Snapfront_v1.0.0.zip",
             "url": "https://github.com/abaye123/Snapfront/releases/download/v1.0.0/Snapfront_v1.0.0.zip",
             "size": 88945,
-            "downloads": 4
+            "downloads": 5
           }
         ]
       }
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 330,
+      "downloads": 332,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",
@@ -1457,7 +1457,7 @@
             "name": "ZerachExplorer_setup.exe",
             "url": "https://github.com/abaye123/ZerachExplorer/releases/download/v2.0.0/ZerachExplorer_setup.exe",
             "size": 45790448,
-            "downloads": 10
+            "downloads": 11
           }
         ]
       }
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 195,
+      "downloads": 196,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1492,7 +1492,7 @@
             "name": "FAT32Formatter_v1.0.0.exe",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0.exe",
             "size": 22423528,
-            "downloads": 143
+            "downloads": 144
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.rar",
@@ -1529,7 +1529,7 @@
       ],
       "pricing": "free",
       "stars": 4,
-      "downloads": 56,
+      "downloads": 57,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.1",
@@ -1540,7 +1540,7 @@
             "name": "TalmudFormulas-Setup-1.0.1.exe",
             "url": "https://github.com/abaye123/TalmudFormulas/releases/download/v1.0.1/TalmudFormulas-Setup-1.0.1.exe",
             "size": 180856984,
-            "downloads": 8
+            "downloads": 9
           }
         ]
       }
@@ -1564,7 +1564,7 @@
       ],
       "pricing": "free",
       "stars": 1,
-      "downloads": 15,
+      "downloads": 16,
       "hasRelease": true,
       "release": {
         "tag": "v1.2.0",
@@ -1575,7 +1575,7 @@
             "name": "audio_analyzer_v1.2.0.exe",
             "url": "https://github.com/abaye123/AudioAnalyzer/releases/download/v1.2.0/audio_analyzer_v1.2.0.exe",
             "size": 170800168,
-            "downloads": 13
+            "downloads": 14
           }
         ]
       }

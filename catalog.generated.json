@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:37:42.617Z",
+  "generatedAt": "2026-12-18T11:46:46.860Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 974,
+      "downloads": 975,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 192
+            "downloads": 193
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 333,
+      "downloads": 334,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",
@@ -1457,7 +1457,7 @@
             "name": "ZerachExplorer_setup.exe",
             "url": "https://github.com/abaye123/ZerachExplorer/releases/download/v2.0.0/ZerachExplorer_setup.exe",
             "size": 45790448,
-            "downloads": 11
+            "downloads": 12
           }
         ]
       }

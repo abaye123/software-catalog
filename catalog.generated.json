@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:10:55.753Z",
+  "generatedAt": "2026-12-21T13:50:31.720Z",
   "software": [
     {
       "id": "cosmos",
@@ -964,7 +964,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/ItimHebrewCalendar/",
       "stars": 13,
-      "downloads": 1082,
+      "downloads": 1084,
       "hasRelease": true,
       "release": {
         "tag": "v1.8.2",
@@ -975,7 +975,7 @@
             "name": "ItimHebrewCalendar-Setup-1.8.2.exe",
             "url": "https://github.com/abaye123/ItimHebrewCalendar/releases/download/v1.8.2/ItimHebrewCalendar-Setup-1.8.2.exe",
             "size": 78255186,
-            "downloads": 256
+            "downloads": 257
           }
         ]
       }
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 986,
+      "downloads": 987,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 201
+            "downloads": 202
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1279,7 +1279,7 @@
       ],
       "pricing": "free",
       "stars": 2,
-      "downloads": 106,
+      "downloads": 107,
       "hasRelease": true,
       "release": {
         "tag": "v2.1.0",
@@ -1290,7 +1290,7 @@
             "name": "Voltrix_setop_2.1.0_signed.exe",
             "url": "https://github.com/abaye123/Voltrix/releases/download/v2.1.0/Voltrix_setop_2.1.0_signed.exe",
             "size": 70424864,
-            "downloads": 66
+            "downloads": 67
           }
         ]
       }
@@ -1481,7 +1481,7 @@
       ],
       "pricing": "free",
       "stars": 0,
-      "downloads": 196,
+      "downloads": 197,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1492,7 +1492,7 @@
             "name": "FAT32Formatter_v1.0.0.exe",
             "url": "https://github.com/abaye123/FAT32Formatter/releases/download/v1.0.0/FAT32Formatter_v1.0.0.exe",
             "size": 22423528,
-            "downloads": 144
+            "downloads": 145
           },
           {
             "name": "FAT32Formatter_v1.0.0_password_123.rar",

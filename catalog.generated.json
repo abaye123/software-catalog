@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:13:34.515Z",
+  "generatedAt": "2026-12-27T12:22:21.111Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 1009,
+      "downloads": 1010,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 217
+            "downloads": 218
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1360,7 +1360,7 @@
       ],
       "pricing": "free",
       "stars": 1,
-      "downloads": 14,
+      "downloads": 15,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1377,7 +1377,7 @@
             "name": "Laser_Counter_Setup_1.0.0.exe",
             "url": "https://github.com/abaye123/LaserCounter/releases/download/v1.0.0/Laser_Counter_Setup_1.0.0.exe",
             "size": 24620112,
-            "downloads": 3
+            "downloads": 4
           }
         ]
       }
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 346,
+      "downloads": 347,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:22:12.822Z",
+  "generatedAt": "2026-12-29T14:14:34.889Z",
   "software": [
     {
       "id": "cosmos",
@@ -1187,7 +1187,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/TapLingo/",
       "stars": 2,
-      "downloads": 97,
+      "downloads": 100,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.0",
@@ -1198,7 +1198,7 @@
             "name": "TapLingo-Setup-1.0.0.exe",
             "url": "https://github.com/abaye123/TapLingo/releases/download/v1.0.0/TapLingo-Setup-1.0.0.exe",
             "size": 8222024,
-            "downloads": 97
+            "downloads": 100
           }
         ]
       }

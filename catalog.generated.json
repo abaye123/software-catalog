@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:23:24.349Z",
+  "generatedAt": "2026-12-31T13:40:38.056Z",
   "software": [
     {
       "id": "cosmos",
@@ -998,7 +998,7 @@
       "pricing": "free",
       "page": "https://abaye123.github.io/MusicRadio/",
       "stars": 2,
-      "downloads": 1024,
+      "downloads": 1025,
       "hasRelease": true,
       "release": {
         "tag": "v1.0.13",
@@ -1021,7 +1021,7 @@
             "name": "latest.yml",
             "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/latest.yml",
             "size": 390,
-            "downloads": 225
+            "downloads": 226
           },
           {
             "name": "musicradio-1.0.13-linux-amd64.deb",
@@ -1314,7 +1314,7 @@
       ],
       "pricing": "free",
       "stars": 3,
-      "downloads": 31,
+      "downloads": 32,
       "hasRelease": true,
       "release": {
         "tag": "v0.6.0",
@@ -1325,7 +1325,7 @@
             "name": "shchametai_0.6.0_x64-portable.exe",
             "url": "https://github.com/abaye123/shchametai/releases/download/v0.6.0/shchametai_0.6.0_x64-portable.exe",
             "size": 9763840,
-            "downloads": 3
+            "downloads": 4
           },
           {
             "name": "shchametai_0.6.0_x64-setup.exe",
@@ -1434,7 +1434,7 @@
       ],
       "pricing": "free",
       "stars": 7,
-      "downloads": 349,
+      "downloads": 350,
       "hasRelease": true,
       "release": {
         "tag": "v2.0.0",
